@@ -1,4 +1,5 @@
 name: Build PrintSaver for Windows
+# Installer is rebuilt automatically when desktop sources or this workflow changes.
 
 on:
   workflow_dispatch:
