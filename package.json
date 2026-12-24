@@ -44,10 +44,23 @@
   "build": {
     "appId": "com.nazari.printsaver",
     "productName": "PrintSaver",
-    "directories": { "output": "release" },
-    "files": ["dist/**/*", "electron/**/*", "package.json"],
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "package.json"
+    ],
     "win": {
-      "target": [{ "target": "nsis", "arch": ["x64"] }],
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
       "artifactName": "PrintSaver-Setup-${version}-${arch}.${ext}"
     },
     "nsis": {
@@ -56,9 +69,7 @@
       "allowToChangeInstallationDirectory": true,
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true,
-      "shortcutName": "PrintSaver",
-      "installerLanguages": ["en_US"],
-      "language": "en_US"
+      "shortcutName": "PrintSaver"
     }
   }
 }
