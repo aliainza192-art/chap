@@ -1,0 +1,6 @@
+{
+  "name": "PrintSaver - بهینه‌ساز عکس برای چاپ و کاهش استهلاک پرینتر",
+  "description": "ابزار پیشرفته تبدیل تصاویر اسناد، جزوات و اسلایدها به نسخه فوق‌العاده تمیز با پس‌زمینه سفید خالص و کمترین مصرف کارتریج و استهلاک پرینتر",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
